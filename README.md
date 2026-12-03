@@ -16,7 +16,9 @@ The goal is to help beginners understand how modern ML models are deployed, serv
 | 04 | Deploying Your First ML Model Using KServe | [Notes, InferenceService YAML and sample input](video-04-first-model-deployment/README.md) |
 | 05 | Deploy ML Models from Private S3 Storage with KServe and MinIO | [Notes, MinIO manifests, upload script and KServe YAML](video-05-private-model-storage-s3-minio/README.md) |
 
-YouTube links for Episodes 3–5 will be added after publication.
+| 06 | Understanding KServe Serving Runtimes – ModelServer vs MLServer | [Notes, runtime manifests and V1/V2 inputs](video-06-serving-runtimes/README.md) |
+
+YouTube links for Episodes 3–6 will be added after publication.
 
 ## 🛠️ Technology Stack
 
@@ -54,6 +56,7 @@ video-02-kserve-architecture/
 video-03-kserve-installation/
 video-04-first-model-deployment/
 video-05-private-model-storage-s3-minio/
+video-06-serving-runtimes/
 resources/
 ```
 
