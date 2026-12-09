@@ -17,8 +17,9 @@ The goal is to help beginners understand how modern ML models are deployed, serv
 | 05 | Deploy ML Models from Private S3 Storage with KServe and MinIO | [Notes, MinIO manifests, upload script and KServe YAML](video-05-private-model-storage-s3-minio/README.md) |
 
 | 06 | Understanding KServe Serving Runtimes – ModelServer vs MLServer | [Notes, runtime manifests and V1/V2 inputs](video-06-serving-runtimes/README.md) |
+| 07 | KServe Framework Runtimes – XGBoost, TensorFlow, PyTorch and Triton | [Notes, XGBoost and TensorFlow manifests, and inference input](video-07-framework-runtimes/README.md) |
 
-YouTube links for Episodes 3–6 will be added after publication.
+YouTube links for Episodes 3–7 will be added after publication.
 
 ## 🛠️ Technology Stack
 
@@ -45,6 +46,9 @@ By following this repository, you will learn how to:
 - Configure private S3-compatible model access using Kubernetes Secrets and ServiceAccounts.
 - Use MinIO locally to practise S3 model storage without an AWS account.
 - Explore model serving runtimes and scalable model serving on Kubernetes.
+- Compare framework runtimes for XGBoost, TensorFlow, PyTorch and Triton.
+- Understand runtime-specific model artifact filenames and directory layouts.
+- Deploy XGBoost and TensorFlow models and test V1/V2 inference requests.
 
 ## 🏗️ Repository Structure
 
@@ -57,6 +61,7 @@ video-03-kserve-installation/
 video-04-first-model-deployment/
 video-05-private-model-storage-s3-minio/
 video-06-serving-runtimes/
+video-07-framework-runtimes/
 resources/
 ```
 
